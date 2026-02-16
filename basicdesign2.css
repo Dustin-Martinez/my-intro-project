@@ -1,0 +1,133 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #121212;
+    color: white;
+    position: relative;
+}
+
+
+.header {
+    background-color: #401d3e;
+    padding: 20px;
+    text-align: center;
+    font-family: "Fira Sans", sans-serif;
+}
+
+.header h1 {
+    margin: 0;
+    font-size: 36px;
+}
+
+.intro-box {
+    background-color: #28282850;
+    padding: 20px;
+    margin: 20px;
+    text-align: center;
+    border-radius: 10px;
+    box-shadow: 0 0 15px rgba(0, 0, 0, 0.2);
+    border-color: #cbaabb;
+    box-shadow: 0 0 15px #6A0DAD;
+    outline: none;
+}
+
+.intro-box h2 {
+    margin: 0;
+    font-size: 28px;
+    color: #b193b7;
+    font-family: "Poppins", sans-serif;
+}
+
+.intro-box p {
+    font-size: 16px;
+    color: #b3b3b3;
+    font-family: "Lora", serif;
+}
+
+/* Album section */
+.album-section {
+    margin: 20px;
+}
+
+.album-row {
+    display: flex;
+    justify-content: space-around;
+    flex-wrap: wrap;
+}
+
+.album-card {
+    background-color: #28282850;
+    width: 300px;
+    margin: 20px;
+    padding: 20px;
+    border-radius: 10px;
+    text-align: center;
+    box-shadow: 0 0 15px rgba(0, 0, 0, 0.2);
+    transition: transform 0.3s;
+    border-color: #cbaabb;
+    box-shadow: 0 0 15px #6A0DAD;
+    outline: none;
+}
+
+.album-card:hover {
+    transform: scale(1.05);
+}
+
+.album-card img {
+    width: 100%;
+    border-radius: 5px;
+    height:300px;
+}
+
+.album-card h3 {
+    color: #b193b7;
+    margin-top: 15px;
+    font-size: 22px;
+    font-family: "Poppins", sans-serif;
+}
+
+.album-card p {
+    color: #b3b3b3;
+    font-size: 16px;
+    margin-top: 10px;
+    line-height: 1.6;
+    font-family: "Lora", serif;
+}
+#background-video {
+width: 100%;
+background: linear-gradient(to top, rgb(0,0,0,0.5)50%, rgb(0,0,0,0.5)50%), url(vidimages/live1.mp4);
+background-position: center;
+background-size: cover;
+height: 100%;
+object-fit: fill;
+z-index: -1;
+position: absolute;
+}
+
+a button{
+    transition: all 0.3s ease-in-out;
+    scale:1;
+    margin: 10px;
+    width: 15vh;
+    height: 7vh;
+    border-radius: 120px;
+    background-color: rgba(0, 0, 0, .5);
+    color: #b193b7;
+    border-color: black;
+    border-width: 4px;
+    font-weight: 500;
+    font-style: normal;
+    font-size: 16px;
+
+}
+a button:hover,
+a button:focus {
+    scale:1.2;
+    border-color: #6A0DAD;
+    box-shadow: 0 0 10px #6A0DAD;
+    outline: none;
+}
+.box4{
+    margin-top: 5vh;
+    margin-left: 41.5%;
+}
