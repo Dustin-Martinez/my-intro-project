@@ -22,17 +22,6 @@ The page includes:
 
 ---
 
-## 📂 Project Structure
-
-```
-/my-intro-project
-│
-├── home.html
-└── style.basicdesign.css
-```
-
----
-
 ## 🚀 How to Run
 
 1. Clone the repository:  
